@@ -35,15 +35,6 @@ The current firmware is designed for the StainPilot control system based on:
 
 Detailed wiring and hardware configuration are provided in the StainPilot Hardware Construction Guide.
 
-## Directory structure
-
-```text
-firmware/
-├── README.md
-└── StainPilot_Firmware/
-    └── StainPilot_Firmware.ino
-```
-
 ## Installation
 
 1. Install the Arduino IDE.
