@@ -26,7 +26,7 @@ microscopy (SMLM) and expansion microscopy.
 - `firmware/` – Arduino control firmware
 - `protocols/` – Example SMLM and expansion microscopy protocols
 - `hardware/` – Hardware design and construction information
-- `docs/` – User guides and experimental documentation
+
 
 ## Citation
 
